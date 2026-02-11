@@ -3,3 +3,4 @@ git status 状态感知
 git add    git commit -m "input note"
 git log 查看过去的日志
 git restore 撤销操作
+git checkout test-branch  跳转到分支
